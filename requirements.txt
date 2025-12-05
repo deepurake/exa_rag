@@ -1,0 +1,19 @@
+aiokafka>=0.10.0      # or just: aiokafka
+# DO NOT pin kafka-python yourself
+aiohttp==3.9.1
+beautifulsoup4==4.12.2
+lxml==4.9.3
+qdrant-client==1.7.0
+sentence-transformers==2.2.2
+openai==1.12.0
+httpx==0.27.2  # Pin httpx to avoid proxies parameter issue with OpenAI client
+anthropic==0.18.1
+redis==5.0.1
+pydantic>=2.7.4
+fastapi==0.109.2
+uvicorn==0.27.1
+python-dotenv==1.0.1
+numpy==1.26.3
+tiktoken==0.5.2
+aiofiles==23.2.1
+lmdbm
